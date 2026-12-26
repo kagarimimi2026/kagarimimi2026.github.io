@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mimi Kagari</title>
+  <meta name="description" content="Mimi Kagari — Just a wanderer hailing upon this world to try and make it a better place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <div id="entry-gate" class="entry-gate" role="button" tabindex="0" aria-label="Click or tap anywhere to enter the website">
+    <div class="entry-gate-inner">
+      <p class="entry-kicker">Mimi Kagari</p>
+      <p class="entry-prompt">Click/Tap to enter.</p>
+      <p class="entry-note">
+        This website uses automatic sound playback, which is something most modern browsers block until first interaction with the website.
+      </p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a href="#home" class="site-title">Mimi Kagari</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#now" class="nav-link" data-section="now">Now</a>
+        <a href="#friends" class="nav-link" data-section="friends">Friends</a>
+        <a href="#hardware" class="nav-link" data-section="hardware">Hardware</a>
+        <a href="#projects" class="nav-link" data-section="projects">Occupation &amp; Projects</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="music-toggle" class="music-toggle" aria-label="Play background music" aria-pressed="false" title="Carrying You — background soundtrack">
+          <span class="music-icon" aria-hidden="true">♪</span>
+          <span id="music-label">Play</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to night mode" aria-pressed="false">
+          <span class="stone-dot" aria-hidden="true"></span>
+          <span id="theme-label">Day</span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- =========================================================
+         HOME — PAZU'S HOUSE
+         ========================================================= -->
+    <section id="home" class="section section-home" aria-labelledby="home-heading">
+      <figure class="plate plate-hero">
+        <div class="plate-frame">
+          <img
+            src="assets/home-cottage.jpg"
+            alt="Pazu's hillside house with white doves fluttering into the morning sky"
+          />
+        </div>
+        <figcaption class="plate-caption">
+          <span>I. Home</span>
+          <span>Pazu&rsquo;s House</span>
+        </figcaption>
+      </figure>
+
+      <div class="intro">
+        <h1 id="home-heading">Mimi Kagari</h1>
+        <p class="bio">
+          Just a wanderer hailing upon this world to try and make it a better place.
+        </p>
+        <div class="intro-links">
+          <a href="https://github.com/kagarimimi2026" target="_blank" rel="noopener noreferrer" class="ext-link">
+            github.com/kagarimimi2026 ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NOW — LAPUTA POST-DESTRUCTION
+         ========================================================= -->
+    <section id="now" class="section" aria-labelledby="now-heading">
+      <div class="section-head">
+        <h2 id="now-heading">Now</h2>
+        <span class="section-meta">Updated Dec 2026</span>
+      </div>
+
+      <figure class="plate">
+        <div class="plate-frame">
+          <img
+            src="assets/now-laputa.jpg"
+            alt="The upper island of Laputa drifting peacefully through the sky after the lower fortress fell away"
+            loading="lazy"
+          />
+        </div>
+        <figcaption class="plate-caption">
+          <span>II. Now</span>
+          <span>Laputa, adrift in the high sky</span>
+        </figcaption>
+      </figure>
+
+      <div class="prose">
+        <p>
+          Right now I&rsquo;m focused on learning, tinkering with small projects, and building a quiet corner of the web that feels like home.
+        </p>
+        <ul class="plain-list">
+          <li><strong>Building:</strong> Personal tools and experiments over on <a href="https://github.com/kagarimimi2026" target="_blank" rel="noopener noreferrer">GitHub</a>.</li>
+          <li><strong>Listening to:</strong> <span id="listening-status">Azumi Inoue&rsquo;s <em>Carrying You</em></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FRIENDS — DOLA'S CREW WITH THE LAPUTA TREASURE
+         ========================================================= -->
+    <section id="friends" class="section" aria-labelledby="friends-heading">
+      <div class="section-head">
+        <h2 id="friends-heading">Friends</h2>
+        <span class="section-meta">Crew &amp; Links</span>
+      </div>
+
+      <figure class="plate">
+        <div class="plate-frame">
+          <img
+            src="assets/friends-pirates.jpg"
+            alt="Dola's crew showing off the jewelry they brought back from Laputa"
+            loading="lazy"
+          />
+        </div>
+        <figcaption class="plate-caption">
+          <span>III. Friends</span>
+          <span>Dola&rsquo;s crew &amp; the Laputa treasure</span>
+        </figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table class="friends-table">
+          <thead>
+            <tr>
+              <th scope="col">Friend</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Kuki</th>
+              <td>An adorable girl who brings nothing but positivity to this world.</td>
+            </tr>
+            <tr>
+              <th scope="row">candygoogy</th>
+              <td>
+                Another beautiful girl who makes awesome stuff like featherplay (YouTube Music client) and Facet (Windows Snipping Tool alternative) mostly in Rust.
+                <span class="social-ref">(<a href="https://github.com/candygoogy" target="_blank" rel="noopener noreferrer">GitHub: candygoogy</a>)</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">ios7jbpro</th>
+              <td>
+                A serious boy who makes cool projects like Lyrictified.
+                <span class="social-ref">(<a href="https://github.com/ios7jbpro" target="_blank" rel="noopener noreferrer">GitHub: ios7jbpro</a>)</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="entry-list">
+        <li class="entry-row">
+          <span class="entry-name">swordsmaster2</span>
+          <span class="entry-desc">
+            A beautiful Geometry Dash/WoW streamer who I hold dear to myself.
+            <span class="social-ref">(<a href="https://twitch.tv/swordsmaster2" target="_blank" rel="noopener noreferrer">Twitch: swordsmaster2</a>)</span>
+          </span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Kostka Brukowa</span>
+          <span class="entry-desc">A cute person I met in AOSP community.</span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Silhoueska Elze</span>
+          <span class="entry-desc">
+            A pretty retired osu! streamer who I try my best to support throughout her life.
+            <span class="social-ref">(<a href="https://twitch.tv/silhoueska_elze" target="_blank" rel="noopener noreferrer">Twitch: silhoueska_elze</a>)</span>
+          </span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Nyxus Moonwolf</span>
+          <span class="entry-desc">A goated software developer following the same philosophy as I do. Also the leader of a Turkish software development group I&rsquo;m a part of.</span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Iris Nkrichronos</span>
+          <span class="entry-desc">
+            A precious software developer who tries her best to navigate through life while collaborating with people she knows best suitable for the project she has at hand. Also the leader of an international software development group I&rsquo;m a part of.
+            <span class="social-ref">(<a href="https://github.com/code-irisnk" target="_blank" rel="noopener noreferrer">GitHub: code-irisnk</a>)</span>
+          </span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Haru_Urara_9</span>
+          <span class="entry-desc">An awesome developer I met thanks to my possession of a specific Turkish phone.</span>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Lina Yuna</span>
+          <span class="entry-desc">
+            Another goated software developer I met thanks to my possession of a specific Turkish laptop.
+            <span class="social-ref">(<a href="https://github.com/linayuna727" target="_blank" rel="noopener noreferrer">GitHub: linayuna727</a>)</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         HARDWARE — THE GARDENER ROBOT
+         ========================================================= -->
+    <section id="hardware" class="section" aria-labelledby="hardware-heading">
+      <div class="section-head">
+        <h2 id="hardware-heading">Hardware</h2>
+        <span class="section-meta">Daily Gear</span>
+      </div>
+
+      <figure class="plate">
+        <div class="plate-frame">
+          <img
+            src="assets/hardware-gardener-robot.jpg"
+            alt="The Laputan gardener robot offering a flower to Sheeta and Pazu"
+            loading="lazy"
+          />
+        </div>
+        <figcaption class="plate-caption">
+          <span>IV. Hardware</span>
+          <span>The Gardener Robot</span>
+        </figcaption>
+      </figure>
+
+      <h3 class="subhead">Main rig</h3>
+      <dl class="spec-table">
+        <div class="spec-row">
+          <dt>Computer</dt>
+          <dd>Casper Excalibur G770 (12th Gen / RTX variant)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>OS</dt>
+          <dd>CachyOS rolling Umbriel / Windows 11 26H2</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Keyboard</dt>
+          <dd>MSI Vigor GK30 (Black)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Mouse</dt>
+          <dd>Logitech M185 (new variant)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Audio</dt>
+          <dd>JBL Quantum 50C (Wired) / Samsung Galaxy Buds3 (Bluetooth)</dd>
+        </div>
+      </dl>
+
+      <h3 class="subhead">Other gear</h3>
+      <dl class="spec-table">
+        <div class="spec-row">
+          <dt>Second laptop / Homelab</dt>
+          <dd>HP 15-rb004nt (Windows 11 26H2)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Phone</dt>
+          <dd>Samsung Galaxy M34 5G (stock One UI)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Second phone</dt>
+          <dd>Xiaomi Redmi Note 12 Pro (stock HyperOS)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Smartwatch</dt>
+          <dd>Samsung Galaxy Watch FE (stock One UI Watch)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- =========================================================
+         OCCUPATION & PROJECTS — PAZU GETTING DINNER FOR HIS BOSS
+         ========================================================= -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">Occupation &amp; Projects</h2>
+        <span class="section-meta">Work</span>
+      </div>
+
+      <figure class="plate">
+        <div class="plate-frame">
+          <img
+            src="assets/projects-workshop.jpg"
+            alt="Pazu getting dinner for his boss in the mining town"
+            loading="lazy"
+          />
+        </div>
+        <figcaption class="plate-caption">
+          <span>V. Occupation &amp; Projects</span>
+          <span>Pazu getting dinner for his boss</span>
+        </figcaption>
+      </figure>
+
+      <ul class="entry-list project-list">
+        <li class="entry-row">
+          <span class="entry-name">Windhawk mods</span>
+          <div class="entry-desc">
+            <p>Personal mods made to enhance Windows 11 experience.</p>
+            <div class="repo-links">
+              <a href="https://github.com/kagarimimi2026/windhawk-mods" target="_blank" rel="noopener noreferrer">kagarimimi2026/windhawk-mods ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Quanta NLAK stuff</span>
+          <div class="entry-desc">
+            <p>Personal tools to enhance my personal experience with Windows and Linux on the specific hardware I use in my daily life.</p>
+            <div class="repo-links">
+              <a href="https://github.com/kagarimimi2026/excalibur-power-cli" target="_blank" rel="noopener noreferrer">kagarimimi2026/excalibur-power-cli ↗</a>
+              <a href="https://github.com/kagarimimi2026/excalibur-lighting-driver" target="_blank" rel="noopener noreferrer">kagarimimi2026/excalibur-lighting-driver ↗</a>
+              <a href="https://github.com/kagarimimi2026/windhawk-mods/tree/master/hardware-specific/Quanta-NLAK/Hotkey-OSD-Mica-UI" target="_blank" rel="noopener noreferrer">Hotkey-OSD-Mica-UI ↗</a>
+              <a href="https://github.com/elrant/excalibur" target="_blank" rel="noopener noreferrer">elrant/excalibur ↗</a>
+            </div>
+          </div>
+        </li>
+        <li class="entry-row">
+          <span class="entry-name">Android/One UI mods</span>
+          <div class="entry-desc">
+            <p>Personal root modules to enhance my personal experience with One UI versions 8.5 and later.</p>
+            <div class="repo-links">
+              <a href="https://github.com/kagarimimi2026/ltw-auto-mirroring" target="_blank" rel="noopener noreferrer">kagarimimi2026/ltw-auto-mirroring ↗</a>
+              <a href="https://github.com/kagarimimi2026/animatedtiles" target="_blank" rel="noopener noreferrer">kagarimimi2026/animatedtiles ↗</a>
+              <a href="https://github.com/elrant/ReVector" target="_blank" rel="noopener noreferrer">elrant/ReVector ↗</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-copy">
+        Website Copyright (C) Mimi Kagari. Section images and theme inspiration belong to &ldquo;Laputa: Castle in the Sky&rdquo;, a Studio Ghibli masterpiece.
+      </p>
+      <div class="footer-links">
+        <a href="https://github.com/kagarimimi2026" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
